@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Web Calculator - Task</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #13ea57;
+        }
+
+        .calc-card {
+            background: rgb(76, 26, 130);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            width: 320px;
+            text-align: center;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 2px solid #161010;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .btn-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        button {
+            padding: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            background-color: #48b58f;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .result-box {
+            margin-top: 20px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="calc-card">
+        <h2>Calculator</h2>
+        <form id="calculatorForm">
+            <input type="number" id="num1" placeholder="Enter first number">
+            <input type="number" id="num2" placeholder="Enter second number">
+
+            <div class="btn-group">
+                <button type="button" onclick="doMath('add')">Add (+)</button>
+                <button type="button" onclick="doMath('sub')">Sub (-)</button>
+                <button type="button" onclick="doMath('mul')">Mul (×)</button>
+                <button type="button" onclick="doMath('div')">Div (÷)</button>
+            </div>
+        </form>
+
+        <div class="result-box">
+            <h3 id="display">Result: --</h3>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+
+</html>
